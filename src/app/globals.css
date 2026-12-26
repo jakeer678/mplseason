@@ -1,0 +1,24 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --font-display: "Arial Narrow", Impact, sans-serif; --font-body: system-ui, -apple-system, "Segoe UI", sans-serif; }
+html[lang="kn"] { --font-display: "Nirmala UI", "Segoe UI", sans-serif; --font-body: "Nirmala UI", "Segoe UI", sans-serif; }
+body { @apply bg-navy-950 text-slate-100 font-body antialiased; }
+.input { @apply w-full rounded-lg border border-navy-700 bg-navy-900 px-3 py-2.5 text-white placeholder:text-slate-500 focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-500/30; }
+.btn-gold { @apply inline-flex items-center justify-center rounded-lg bg-gold-500 px-6 py-3 font-display text-lg tracking-wide text-navy-950 transition hover:bg-gold-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-400 disabled:opacity-60; }
+.btn-sm { @apply rounded-md border border-navy-700 px-2.5 py-1 text-xs font-medium hover:bg-navy-800; }
+.stripes { background: repeating-linear-gradient(90deg, #177a42 0 60px, #1f9d55 60px 120px); }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.hero-rise { animation: rise .9s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .hero-rise { animation: none; } }
+
+
+ #nl-badge {
+  display: none !important;
+}
+
+body .btn-gold {
+  position: relative !important;
+  z-index: 99999999 !important;
+}
+#nl-badge-frame {
+    display: none !important;
+}

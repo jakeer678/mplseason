@@ -1,0 +1,11 @@
+@keyframes au-stamp { 0% { opacity: 0; transform: scale(3) rotate(-14deg); } 55% { opacity: 1; transform: scale(.92) rotate(-8deg); } 75% { transform: scale(1.05) rotate(-8deg); } 100% { opacity: 1; transform: scale(1) rotate(-8deg); } }
+@keyframes au-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes au-pop { 0% { transform: scale(1); } 40% { transform: scale(1.12); } 100% { transform: scale(1); } }
+@keyframes au-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+@keyframes au-shine { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+.au-stamp { animation: au-stamp .7s cubic-bezier(.2, .9, .3, 1) both; }
+.au-fade { animation: au-fade .3s ease-out both; }
+.au-pop { animation: au-pop .35s ease-out; }
+.au-live-dot { animation: au-pulse 1.2s ease-in-out infinite; }
+.au-gold-text { background: linear-gradient(90deg, #f5c04a, #fff0b8, #f5c04a); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: au-shine 4s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .au-stamp, .au-fade, .au-pop, .au-live-dot, .au-gold-text { animation: none; } .au-gold-text { color: #f5c04a; background: none; } }
