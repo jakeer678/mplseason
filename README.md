@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MALLA B Premier League – Season 2
 
 1. `npm install`
@@ -11,3 +12,7 @@ The IAM user needs s3:PutObject, s3:GetObject, s3:DeleteObject on the bucket.
 ## Approved players PDF (admin only)
 
 On the committee dashboard, select **Download approved players PDF**. The complete approved-player list opens in a new tab, regardless of dashboard filters or pagination. Choose **Save as PDF** in the print dialog and disable browser headers and footers. The list includes registration IDs, names, mobile numbers, roles, and villages, with **Developed by Jakeer sasanoor** at the top-right of each page. This uses browser PDF printing without extra dependencies.
+=======
+"# mplseason" 
+"# mplseason" 
+>>>>>>> ca5b67befc90c813679c0ea17fc144a5d9b22c59
